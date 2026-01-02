@@ -1,0 +1,39 @@
+.snackbar-container {
+    visibility: hidden;
+    position: fixed;
+    top: 25px;
+    /* left: 5;
+    right: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center; */
+    z-index: 100;
+  
+}
+
+.custom-green {
+  background-color: #0cec55;
+}
+.custom-red {
+  background-color: #6641bc;
+}
+
+
+.snackbar {
+    min-width: 80%;
+    /* background-color: #5cec55; */
+    color: #fff;
+    text-align: left;
+    border-radius: 4px;
+    padding: 6px;
+    padding-left: 20px;
+    bottom: 30px;
+    font-size: 17px;
+    /* transition: visibility 0s, opacity 0.5s ease-in-out;
+    opacity: 0; */
+  }
+  
+  .snackbar-container.show {
+    visibility: visible;
+    opacity: 1;
+  }

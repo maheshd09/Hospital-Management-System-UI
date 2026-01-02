@@ -1,0 +1,208 @@
+/* Container Styling */
+
+.dummy-doctor-list-container {
+  display: flex;
+  flex-wrap: nowrap;
+  background: #f9f9f9;
+  gap: 20px;
+  overflow-x: auto;
+  /* Allow horizontal scrolling */
+  padding: 20px;
+  scroll-behavior: smooth;
+  /* Smooth scrolling for better UX */
+}
+
+.dummy-doctor-list-item {
+  width: 100%;
+  min-width: 200px;
+  justify-content: center;
+    display: flex;
+    padding-bottom: 20px;
+}
+
+/* Individual Doctor Card */
+.dummy-doctor-list-item-card {
+  width: 100%;
+  margin: 20px auto;
+  max-width: 350px;
+  min-width: 250px;
+  min-height: 75%;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  /* ddemd */
+min-width: 250px;
+  margin: 10px;
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s;
+  border: 2px solid grey;
+  
+}
+
+.dummy-imagescard {
+  gap: 20px;
+}
+
+/* Hover Interaction */
+.dummy-doctor-list-item-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Styling */
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  /* Fixed height for consistency */
+  object-fit: cover;
+  /* Prevents image distortion */
+}
+
+/* Card Body */
+.dummy-doctor-card-body {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+/* Card Title */
+.card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Card Text */
+.card-text {
+  font-size: 1rem;
+  color: #6c757d;
+  margin-bottom: 15px;
+}
+
+/* Doctors Availability and Details */
+.dummy-doctor-card-body p {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  color: #495057;
+}
+
+/* Button Styling */
+.btn-primary {
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  width: 100%;
+  /* Full-width buttons for consistency */
+  transition: background-color 0.3s ease;
+}
+
+/* Button Hover States */
+.btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+/* Enabled and Disabled Buttons */
+.btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+  border-color: #bd2130;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .doctor-list-item-card {
+    max-width: 30%;
+    /* Adjust for three cards per row */
+  }
+}
+
+@media (max-width: 992px) {
+  .doctor-list-item-card {
+    max-width: 45%;
+    /* Adjust for two cards per row */
+  }
+}
+
+@media (max-width: 768px) {
+  .doctor-list-item-card {
+    max-width: 100%;
+    /* One card per row for smaller screens */
+  }
+}
+
+/* Table for Doctor Info */
+.doctor-info-table-div {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow-x: auto;
+  /* Horizontal scroll for tables */
+  margin-top: 3rem;
+}
+
+/* Removed unnecessary commented-out styles */
+
+/* Global Styling */
+.dummy-doctor-header {
+  background-color: #f9f9f9;
+}
+
+.dummy-doctor-model-content {
+  height: fit-content !important;
+}
+
+
+/* swipper */
+.swiper-pagination-fraction,
+.swiper-pagination-custom,
+.swiper-horizontal>.swiper-pagination-bullets,
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: var(--swiper-pagination-bottom, 3px) !important;
+}
+
+.swiper-wrapper {
+  gap: 2px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.swiper-slide.swiper-slide-active {
+  margin-right: 0;
+  width: 100%;
+  /* min-width: 200px; */
+}
+
+.swiper-slide.swiper-slide-active {
+  margin-right: 0;
+  width: 100%;
+  /* min-width: 200px; */
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+
+  background-color:rgb(204 204 204 / 60%);
+  padding: 33px 13px;
+}

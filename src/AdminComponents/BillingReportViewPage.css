@@ -1,0 +1,39 @@
+.report-view-container {
+    padding: 30px;
+    background: #fff;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+  }
+  
+  .report-view-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .table-wrapper {
+    overflow-x: auto;
+    width: 100%;
+  }
+  
+  .report-table {
+    min-width: auto; /* or adjust based on columns */
+    border-collapse: collapse;
+    width: 100%;
+  }
+  
+  
+  .report-table th,
+  .report-table td {
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    text-align: left;
+  }
+  
+  .report-table th {
+    background-color: #f5f5f5;
+  }
+  
+  .report-table tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+  

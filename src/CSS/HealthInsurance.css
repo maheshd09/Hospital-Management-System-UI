@@ -1,0 +1,14 @@
+.healthInsurance-ul {
+    column-count: 2; /* Divide the list into 2 columns */
+    column-gap: 20px; /* Add space between the columns */
+    padding-left: 20px; /* Maintain padding for the list */
+    margin: 0 auto;
+    max-width: 800px; 
+    text-align: center;
+}
+
+.healthInsurance-ul li {
+    text-align: left;
+    margin-bottom: 20px;
+    break-inside: avoid
+} 
